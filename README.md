@@ -1,4 +1,7 @@
 # minish downloader
+<img width="232" height="230" alt="Captura de pantalla 2026-12-21 211424" src="https://github.com/user-attachments/assets/d2c1fed6-c0fe-46cf-895f-ce1fcc805aed" />
+
+
 
 Descargador personal con interfaz web local, basado en [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
